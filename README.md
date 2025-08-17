@@ -1,0 +1,2 @@
+# Extraindo-palavrachave
+projeto strings
